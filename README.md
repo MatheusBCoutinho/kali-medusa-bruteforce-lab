@@ -90,7 +90,7 @@ Os resultados demonstram a importância de:
 ![Versão do Medusa](02-versao-medusa.webp.png)
 
 ### 3. Varredura de serviços com Nmap
-![Varredura com Nmap](03-varredura-nmap.webp)
+![Varredura com Nmap](03-varredura-nmap.webp.webp)
 
 
 ## Conclusão
