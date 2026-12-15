@@ -80,14 +80,18 @@ Os resultados demonstram a importância de:
 - Restringir serviços de rede a usuários e máquinas autorizados.
 - Atualizar softwares e reduzir a exposição de serviços desnecessários.
 
+
 ## Evidências
 
-As capturas estão organizadas na pasta `screenshots/`:
+### 1. Teste de autenticação com Medusa
+![Teste com Medusa](01-teste-medusa.webp.png)
 
-- Teste de autenticação SMB com Medusa.
-- Configuração de rede do Kali Linux.
-- Identificação da versão do Medusa.
-- Verificação de conectividade e identificação de serviços com Nmap.
+### 2. Versão do Medusa
+![Versão do Medusa](02-versao-medusa.webp.png)
+
+### 3. Varredura de serviços com Nmap
+![Varredura com Nmap](03-varredura-nmap.webp)
+
 
 ## Conclusão
 
